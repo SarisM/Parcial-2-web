@@ -23,7 +23,7 @@ export default function CommentForm() {
         }
         
         dispatch(addComment(newComment))
-        navigate('/CommentList')
+        navigate('/')
     }
 
     return (
